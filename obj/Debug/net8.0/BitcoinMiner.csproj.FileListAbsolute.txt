@@ -1,0 +1,14 @@
+c:\Users\edgar\OneDrive\git\BtcMiner\bin\Debug\net8.0\BitcoinMiner.exe
+c:\Users\edgar\OneDrive\git\BtcMiner\bin\Debug\net8.0\BitcoinMiner.deps.json
+c:\Users\edgar\OneDrive\git\BtcMiner\bin\Debug\net8.0\BitcoinMiner.runtimeconfig.json
+c:\Users\edgar\OneDrive\git\BtcMiner\bin\Debug\net8.0\BitcoinMiner.dll
+c:\Users\edgar\OneDrive\git\BtcMiner\bin\Debug\net8.0\BitcoinMiner.pdb
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.AssemblyInfoInputs.cache
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.AssemblyInfo.cs
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.csproj.CoreCompileInputs.cache
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.dll
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\refint\BitcoinMiner.dll
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.pdb
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\BitcoinMiner.genruntimeconfig.cache
+c:\Users\edgar\OneDrive\git\BtcMiner\obj\Debug\net8.0\ref\BitcoinMiner.dll
